@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aqeel Arief
 
-<!--
-**AqeelArief/AqeelArief** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student interested in:
 
-Here are some ideas to get you started:
+- Machine Learning
+- Healthcare AI
+- Data Science
+- Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+- MyCareer Helper
+- Audiology ML Research
+- Edge AI Motion Detection
+- Cancer Support Hub
+
+Research:
+- Published research in machine learning and audiology
+
+Currently learning:
+- Advanced ML
+- Data Engineering
+- Healthcare Analytics
